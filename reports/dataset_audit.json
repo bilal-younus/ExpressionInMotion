@@ -1,0 +1,2790 @@
+{
+  "sequences": [
+    {
+      "folder": "Emotions1/agree_continue/cam1",
+      "actor": "Emotions1",
+      "camera": "cam1",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 32,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/agree_continue/cam2",
+      "actor": "Emotions1",
+      "camera": "cam2",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 32,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/agree_continue/cam3",
+      "actor": "Emotions1",
+      "camera": "cam3",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 32,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/agree_continue/cam4",
+      "actor": "Emotions1",
+      "camera": "cam4",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 32,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/agree_continue/cam5",
+      "actor": "Emotions1",
+      "camera": "cam5",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 32,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/clueless/cam1",
+      "actor": "Emotions1",
+      "camera": "cam1",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 31,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/clueless/cam2",
+      "actor": "Emotions1",
+      "camera": "cam2",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 31,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/clueless/cam3",
+      "actor": "Emotions1",
+      "camera": "cam3",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 31,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/clueless/cam4",
+      "actor": "Emotions1",
+      "camera": "cam4",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 31,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/clueless/cam5",
+      "actor": "Emotions1",
+      "camera": "cam5",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 31,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/confusion/cam1",
+      "actor": "Emotions1",
+      "camera": "cam1",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 53,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/confusion/cam2",
+      "actor": "Emotions1",
+      "camera": "cam2",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 53,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/confusion/cam3",
+      "actor": "Emotions1",
+      "camera": "cam3",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 53,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/confusion/cam4",
+      "actor": "Emotions1",
+      "camera": "cam4",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 53,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/confusion/cam5",
+      "actor": "Emotions1",
+      "camera": "cam5",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 53,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/disagree/cam1",
+      "actor": "Emotions1",
+      "camera": "cam1",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 36,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/disagree/cam2",
+      "actor": "Emotions1",
+      "camera": "cam2",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 36,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/disagree/cam3",
+      "actor": "Emotions1",
+      "camera": "cam3",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 36,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/disagree/cam4",
+      "actor": "Emotions1",
+      "camera": "cam4",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 36,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/disagree/cam5",
+      "actor": "Emotions1",
+      "camera": "cam5",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 36,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/disgust/cam1",
+      "actor": "Emotions1",
+      "camera": "cam1",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 53,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/disgust/cam2",
+      "actor": "Emotions1",
+      "camera": "cam2",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 53,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/disgust/cam3",
+      "actor": "Emotions1",
+      "camera": "cam3",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 53,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/disgust/cam4",
+      "actor": "Emotions1",
+      "camera": "cam4",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 53,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/disgust/cam5",
+      "actor": "Emotions1",
+      "camera": "cam5",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 53,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/happy/cam1",
+      "actor": "Emotions1",
+      "camera": "cam1",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 63,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/happy/cam2",
+      "actor": "Emotions1",
+      "camera": "cam2",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 63,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/happy/cam3",
+      "actor": "Emotions1",
+      "camera": "cam3",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 63,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/happy/cam4",
+      "actor": "Emotions1",
+      "camera": "cam4",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 63,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/happy/cam5",
+      "actor": "Emotions1",
+      "camera": "cam5",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 63,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/pleasant_surprise/cam1",
+      "actor": "Emotions1",
+      "camera": "cam1",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 22,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/pleasant_surprise/cam2",
+      "actor": "Emotions1",
+      "camera": "cam2",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 22,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/pleasant_surprise/cam3",
+      "actor": "Emotions1",
+      "camera": "cam3",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 22,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/pleasant_surprise/cam4",
+      "actor": "Emotions1",
+      "camera": "cam4",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 22,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/pleasant_surprise/cam5",
+      "actor": "Emotions1",
+      "camera": "cam5",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 22,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/sad/cam1",
+      "actor": "Emotions1",
+      "camera": "cam1",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 69,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/sad/cam2",
+      "actor": "Emotions1",
+      "camera": "cam2",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 69,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/sad/cam3",
+      "actor": "Emotions1",
+      "camera": "cam3",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 69,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/sad/cam4",
+      "actor": "Emotions1",
+      "camera": "cam4",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 69,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/sad/cam5",
+      "actor": "Emotions1",
+      "camera": "cam5",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 69,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/thinking_memory/cam1",
+      "actor": "Emotions1",
+      "camera": "cam1",
+      "source_expression": "thinking_memory",
+      "class": "thinking_memory",
+      "frame_count": 40,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/thinking_memory/cam2",
+      "actor": "Emotions1",
+      "camera": "cam2",
+      "source_expression": "thinking_memory",
+      "class": "thinking_memory",
+      "frame_count": 40,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/thinking_memory/cam3",
+      "actor": "Emotions1",
+      "camera": "cam3",
+      "source_expression": "thinking_memory",
+      "class": "thinking_memory",
+      "frame_count": 40,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/thinking_memory/cam4",
+      "actor": "Emotions1",
+      "camera": "cam4",
+      "source_expression": "thinking_memory",
+      "class": "thinking_memory",
+      "frame_count": 40,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions1/thinking_memory/cam5",
+      "actor": "Emotions1",
+      "camera": "cam5",
+      "source_expression": "thinking_memory",
+      "class": "thinking_memory",
+      "frame_count": 40,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/agree/cam1",
+      "actor": "Emotions2",
+      "camera": "cam1",
+      "source_expression": "agree",
+      "class": "agree_continue",
+      "frame_count": 35,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/agree/cam2",
+      "actor": "Emotions2",
+      "camera": "cam2",
+      "source_expression": "agree",
+      "class": "agree_continue",
+      "frame_count": 35,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/agree/cam3",
+      "actor": "Emotions2",
+      "camera": "cam3",
+      "source_expression": "agree",
+      "class": "agree_continue",
+      "frame_count": 35,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/agree/cam4",
+      "actor": "Emotions2",
+      "camera": "cam4",
+      "source_expression": "agree",
+      "class": "agree_continue",
+      "frame_count": 35,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/agree/cam5",
+      "actor": "Emotions2",
+      "camera": "cam5",
+      "source_expression": "agree",
+      "class": "agree_continue",
+      "frame_count": 35,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/clueless/cam1",
+      "actor": "Emotions2",
+      "camera": "cam1",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 34,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/clueless/cam2",
+      "actor": "Emotions2",
+      "camera": "cam2",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 34,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/clueless/cam3",
+      "actor": "Emotions2",
+      "camera": "cam3",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 34,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/clueless/cam4",
+      "actor": "Emotions2",
+      "camera": "cam4",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 34,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/clueless/cam5",
+      "actor": "Emotions2",
+      "camera": "cam5",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 34,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/confusion/cam1",
+      "actor": "Emotions2",
+      "camera": "cam1",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 40,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/confusion/cam2",
+      "actor": "Emotions2",
+      "camera": "cam2",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 40,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/confusion/cam3",
+      "actor": "Emotions2",
+      "camera": "cam3",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 40,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/confusion/cam4",
+      "actor": "Emotions2",
+      "camera": "cam4",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 40,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/confusion/cam5",
+      "actor": "Emotions2",
+      "camera": "cam5",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 40,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/disagree/cam1",
+      "actor": "Emotions2",
+      "camera": "cam1",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 60,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/disagree/cam2",
+      "actor": "Emotions2",
+      "camera": "cam2",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 60,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/disagree/cam3",
+      "actor": "Emotions2",
+      "camera": "cam3",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 60,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/disagree/cam4",
+      "actor": "Emotions2",
+      "camera": "cam4",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 60,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/disagree/cam5",
+      "actor": "Emotions2",
+      "camera": "cam5",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 60,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/disgust/cam1",
+      "actor": "Emotions2",
+      "camera": "cam1",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 34,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/disgust/cam2",
+      "actor": "Emotions2",
+      "camera": "cam2",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 34,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/disgust/cam3",
+      "actor": "Emotions2",
+      "camera": "cam3",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 34,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/disgust/cam4",
+      "actor": "Emotions2",
+      "camera": "cam4",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 34,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/disgust/cam5",
+      "actor": "Emotions2",
+      "camera": "cam5",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 34,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/happy/cam1",
+      "actor": "Emotions2",
+      "camera": "cam1",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 81,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/happy/cam2",
+      "actor": "Emotions2",
+      "camera": "cam2",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 81,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/happy/cam3",
+      "actor": "Emotions2",
+      "camera": "cam3",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 81,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/happy/cam4",
+      "actor": "Emotions2",
+      "camera": "cam4",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 81,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/happy/cam5",
+      "actor": "Emotions2",
+      "camera": "cam5",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 81,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/pleasant_surprise/cam1",
+      "actor": "Emotions2",
+      "camera": "cam1",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 57,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/pleasant_surprise/cam2",
+      "actor": "Emotions2",
+      "camera": "cam2",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 57,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/pleasant_surprise/cam3",
+      "actor": "Emotions2",
+      "camera": "cam3",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 57,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/pleasant_surprise/cam4",
+      "actor": "Emotions2",
+      "camera": "cam4",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 57,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/pleasant_surprise/cam5",
+      "actor": "Emotions2",
+      "camera": "cam5",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 57,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/sad/cam1",
+      "actor": "Emotions2",
+      "camera": "cam1",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 47,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/sad/cam2",
+      "actor": "Emotions2",
+      "camera": "cam2",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 47,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/sad/cam3",
+      "actor": "Emotions2",
+      "camera": "cam3",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 47,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/sad/cam4",
+      "actor": "Emotions2",
+      "camera": "cam4",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 47,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/sad/cam5",
+      "actor": "Emotions2",
+      "camera": "cam5",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 47,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/thinking_problem/cam1",
+      "actor": "Emotions2",
+      "camera": "cam1",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 154,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/thinking_problem/cam2",
+      "actor": "Emotions2",
+      "camera": "cam2",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 154,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/thinking_problem/cam3",
+      "actor": "Emotions2",
+      "camera": "cam3",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 154,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/thinking_problem/cam4",
+      "actor": "Emotions2",
+      "camera": "cam4",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 154,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions2/thinking_problem/cam5",
+      "actor": "Emotions2",
+      "camera": "cam5",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 154,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/agree_continue/cam1",
+      "actor": "Emotions3",
+      "camera": "cam1",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 15,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/agree_continue/cam2",
+      "actor": "Emotions3",
+      "camera": "cam2",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 15,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/agree_continue/cam3",
+      "actor": "Emotions3",
+      "camera": "cam3",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 15,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/agree_continue/cam4",
+      "actor": "Emotions3",
+      "camera": "cam4",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 15,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/agree_continue/cam5",
+      "actor": "Emotions3",
+      "camera": "cam5",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 15,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/clueless/cam1",
+      "actor": "Emotions3",
+      "camera": "cam1",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 30,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/clueless/cam2",
+      "actor": "Emotions3",
+      "camera": "cam2",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 30,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/clueless/cam3",
+      "actor": "Emotions3",
+      "camera": "cam3",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 30,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/clueless/cam4",
+      "actor": "Emotions3",
+      "camera": "cam4",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 30,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/clueless/cam5",
+      "actor": "Emotions3",
+      "camera": "cam5",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 30,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/confusion/cam1",
+      "actor": "Emotions3",
+      "camera": "cam1",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 17,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/confusion/cam2",
+      "actor": "Emotions3",
+      "camera": "cam2",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 17,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/confusion/cam3",
+      "actor": "Emotions3",
+      "camera": "cam3",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 17,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/confusion/cam4",
+      "actor": "Emotions3",
+      "camera": "cam4",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 17,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/confusion/cam5",
+      "actor": "Emotions3",
+      "camera": "cam5",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 17,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/disagree/cam1",
+      "actor": "Emotions3",
+      "camera": "cam1",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 42,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/disagree/cam2",
+      "actor": "Emotions3",
+      "camera": "cam2",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 42,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/disagree/cam3",
+      "actor": "Emotions3",
+      "camera": "cam3",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 42,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/disagree/cam4",
+      "actor": "Emotions3",
+      "camera": "cam4",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 42,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/disagree/cam5",
+      "actor": "Emotions3",
+      "camera": "cam5",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 42,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/disgust/cam1",
+      "actor": "Emotions3",
+      "camera": "cam1",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 22,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/disgust/cam2",
+      "actor": "Emotions3",
+      "camera": "cam2",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 22,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/disgust/cam3",
+      "actor": "Emotions3",
+      "camera": "cam3",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 22,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/disgust/cam4",
+      "actor": "Emotions3",
+      "camera": "cam4",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 22,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/disgust/cam5",
+      "actor": "Emotions3",
+      "camera": "cam5",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 22,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/happy/cam1",
+      "actor": "Emotions3",
+      "camera": "cam1",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/happy/cam2",
+      "actor": "Emotions3",
+      "camera": "cam2",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/happy/cam3",
+      "actor": "Emotions3",
+      "camera": "cam3",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/happy/cam4",
+      "actor": "Emotions3",
+      "camera": "cam4",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/happy/cam5",
+      "actor": "Emotions3",
+      "camera": "cam5",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/pleasant_surprise/cam1",
+      "actor": "Emotions3",
+      "camera": "cam1",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/pleasant_surprise/cam2",
+      "actor": "Emotions3",
+      "camera": "cam2",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/pleasant_surprise/cam3",
+      "actor": "Emotions3",
+      "camera": "cam3",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/pleasant_surprise/cam4",
+      "actor": "Emotions3",
+      "camera": "cam4",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/pleasant_surprise/cam5",
+      "actor": "Emotions3",
+      "camera": "cam5",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/sad/cam1",
+      "actor": "Emotions3",
+      "camera": "cam1",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 67,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/sad/cam2",
+      "actor": "Emotions3",
+      "camera": "cam2",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 67,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/sad/cam3",
+      "actor": "Emotions3",
+      "camera": "cam3",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 67,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/sad/cam4",
+      "actor": "Emotions3",
+      "camera": "cam4",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 67,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/sad/cam5",
+      "actor": "Emotions3",
+      "camera": "cam5",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 67,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/thinking_problem/cam1",
+      "actor": "Emotions3",
+      "camera": "cam1",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 57,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/thinking_problem/cam2",
+      "actor": "Emotions3",
+      "camera": "cam2",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 57,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/thinking_problem/cam3",
+      "actor": "Emotions3",
+      "camera": "cam3",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 57,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/thinking_problem/cam4",
+      "actor": "Emotions3",
+      "camera": "cam4",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 57,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions3/thinking_problem/cam5",
+      "actor": "Emotions3",
+      "camera": "cam5",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 57,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/agree/cam1",
+      "actor": "Emotions4",
+      "camera": "cam1",
+      "source_expression": "agree",
+      "class": "agree_continue",
+      "frame_count": 19,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/agree/cam2",
+      "actor": "Emotions4",
+      "camera": "cam2",
+      "source_expression": "agree",
+      "class": "agree_continue",
+      "frame_count": 19,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/agree/cam3",
+      "actor": "Emotions4",
+      "camera": "cam3",
+      "source_expression": "agree",
+      "class": "agree_continue",
+      "frame_count": 19,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/agree/cam4",
+      "actor": "Emotions4",
+      "camera": "cam4",
+      "source_expression": "agree",
+      "class": "agree_continue",
+      "frame_count": 19,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/agree/cam5",
+      "actor": "Emotions4",
+      "camera": "cam5",
+      "source_expression": "agree",
+      "class": "agree_continue",
+      "frame_count": 19,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/clueless/cam1",
+      "actor": "Emotions4",
+      "camera": "cam1",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 17,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/clueless/cam2",
+      "actor": "Emotions4",
+      "camera": "cam2",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 17,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/clueless/cam3",
+      "actor": "Emotions4",
+      "camera": "cam3",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 17,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/clueless/cam4",
+      "actor": "Emotions4",
+      "camera": "cam4",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 17,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/clueless/cam5",
+      "actor": "Emotions4",
+      "camera": "cam5",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 17,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/confusion/cam1",
+      "actor": "Emotions4",
+      "camera": "cam1",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 26,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/confusion/cam2",
+      "actor": "Emotions4",
+      "camera": "cam2",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 26,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/confusion/cam3",
+      "actor": "Emotions4",
+      "camera": "cam3",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 26,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/confusion/cam4",
+      "actor": "Emotions4",
+      "camera": "cam4",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 26,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/confusion/cam5",
+      "actor": "Emotions4",
+      "camera": "cam5",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 26,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/disagree/cam1",
+      "actor": "Emotions4",
+      "camera": "cam1",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 43,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/disagree/cam2",
+      "actor": "Emotions4",
+      "camera": "cam2",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 43,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/disagree/cam3",
+      "actor": "Emotions4",
+      "camera": "cam3",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 43,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/disagree/cam4",
+      "actor": "Emotions4",
+      "camera": "cam4",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 43,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/disagree/cam5",
+      "actor": "Emotions4",
+      "camera": "cam5",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 43,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/disgust/cam1",
+      "actor": "Emotions4",
+      "camera": "cam1",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 76,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/disgust/cam2",
+      "actor": "Emotions4",
+      "camera": "cam2",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 76,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/disgust/cam3",
+      "actor": "Emotions4",
+      "camera": "cam3",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 76,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/disgust/cam4",
+      "actor": "Emotions4",
+      "camera": "cam4",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 76,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/disgust/cam5",
+      "actor": "Emotions4",
+      "camera": "cam5",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 76,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/happy/cam1",
+      "actor": "Emotions4",
+      "camera": "cam1",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 64,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/happy/cam2",
+      "actor": "Emotions4",
+      "camera": "cam2",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 64,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/happy/cam3",
+      "actor": "Emotions4",
+      "camera": "cam3",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 64,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/happy/cam4",
+      "actor": "Emotions4",
+      "camera": "cam4",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 64,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/happy/cam5",
+      "actor": "Emotions4",
+      "camera": "cam5",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 64,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/pleasant_surprise/cam1",
+      "actor": "Emotions4",
+      "camera": "cam1",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 51,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/pleasant_surprise/cam2",
+      "actor": "Emotions4",
+      "camera": "cam2",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 51,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/pleasant_surprise/cam3",
+      "actor": "Emotions4",
+      "camera": "cam3",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 51,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/pleasant_surprise/cam4",
+      "actor": "Emotions4",
+      "camera": "cam4",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 51,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/pleasant_surprise/cam5",
+      "actor": "Emotions4",
+      "camera": "cam5",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 51,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/sad/cam1",
+      "actor": "Emotions4",
+      "camera": "cam1",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 298,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/sad/cam2",
+      "actor": "Emotions4",
+      "camera": "cam2",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 298,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/sad/cam3",
+      "actor": "Emotions4",
+      "camera": "cam3",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 298,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/sad/cam4",
+      "actor": "Emotions4",
+      "camera": "cam4",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 298,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/sad/cam5",
+      "actor": "Emotions4",
+      "camera": "cam5",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 298,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/thinking_memory/cam1",
+      "actor": "Emotions4",
+      "camera": "cam1",
+      "source_expression": "thinking_memory",
+      "class": "thinking_memory",
+      "frame_count": 101,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/thinking_memory/cam2",
+      "actor": "Emotions4",
+      "camera": "cam2",
+      "source_expression": "thinking_memory",
+      "class": "thinking_memory",
+      "frame_count": 101,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/thinking_memory/cam3",
+      "actor": "Emotions4",
+      "camera": "cam3",
+      "source_expression": "thinking_memory",
+      "class": "thinking_memory",
+      "frame_count": 101,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/thinking_memory/cam4",
+      "actor": "Emotions4",
+      "camera": "cam4",
+      "source_expression": "thinking_memory",
+      "class": "thinking_memory",
+      "frame_count": 101,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions4/thinking_memory/cam5",
+      "actor": "Emotions4",
+      "camera": "cam5",
+      "source_expression": "thinking_memory",
+      "class": "thinking_memory",
+      "frame_count": 101,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/agree_continue/cam1",
+      "actor": "Emotions5",
+      "camera": "cam1",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 26,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/agree_continue/cam2",
+      "actor": "Emotions5",
+      "camera": "cam2",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 26,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/agree_continue/cam3",
+      "actor": "Emotions5",
+      "camera": "cam3",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 26,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/agree_continue/cam4",
+      "actor": "Emotions5",
+      "camera": "cam4",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 26,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/agree_continue/cam5",
+      "actor": "Emotions5",
+      "camera": "cam5",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 26,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/clueless/cam1",
+      "actor": "Emotions5",
+      "camera": "cam1",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/clueless/cam2",
+      "actor": "Emotions5",
+      "camera": "cam2",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/clueless/cam3",
+      "actor": "Emotions5",
+      "camera": "cam3",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/clueless/cam4",
+      "actor": "Emotions5",
+      "camera": "cam4",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/clueless/cam5",
+      "actor": "Emotions5",
+      "camera": "cam5",
+      "source_expression": "clueless",
+      "class": "clueless",
+      "frame_count": 28,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/confusion/cam1",
+      "actor": "Emotions5",
+      "camera": "cam1",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 33,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/confusion/cam2",
+      "actor": "Emotions5",
+      "camera": "cam2",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 33,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/confusion/cam3",
+      "actor": "Emotions5",
+      "camera": "cam3",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 33,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/confusion/cam4",
+      "actor": "Emotions5",
+      "camera": "cam4",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 33,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/confusion/cam5",
+      "actor": "Emotions5",
+      "camera": "cam5",
+      "source_expression": "confusion",
+      "class": "confusion",
+      "frame_count": 33,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/disagree/cam1",
+      "actor": "Emotions5",
+      "camera": "cam1",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 33,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/disagree/cam2",
+      "actor": "Emotions5",
+      "camera": "cam2",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 33,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/disagree/cam3",
+      "actor": "Emotions5",
+      "camera": "cam3",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 33,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/disagree/cam4",
+      "actor": "Emotions5",
+      "camera": "cam4",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 33,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/disagree/cam5",
+      "actor": "Emotions5",
+      "camera": "cam5",
+      "source_expression": "disagree",
+      "class": "disagree",
+      "frame_count": 33,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/disgust/cam1",
+      "actor": "Emotions5",
+      "camera": "cam1",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 30,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/disgust/cam2",
+      "actor": "Emotions5",
+      "camera": "cam2",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 30,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/disgust/cam3",
+      "actor": "Emotions5",
+      "camera": "cam3",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 30,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/disgust/cam4",
+      "actor": "Emotions5",
+      "camera": "cam4",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 30,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/disgust/cam5",
+      "actor": "Emotions5",
+      "camera": "cam5",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 30,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/happy/cam1",
+      "actor": "Emotions5",
+      "camera": "cam1",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 39,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/happy/cam2",
+      "actor": "Emotions5",
+      "camera": "cam2",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 39,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/happy/cam3",
+      "actor": "Emotions5",
+      "camera": "cam3",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 39,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/happy/cam4",
+      "actor": "Emotions5",
+      "camera": "cam4",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 39,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/happy/cam5",
+      "actor": "Emotions5",
+      "camera": "cam5",
+      "source_expression": "happy",
+      "class": "happy",
+      "frame_count": 39,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/pleasant_surprise/cam1",
+      "actor": "Emotions5",
+      "camera": "cam1",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 27,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/pleasant_surprise/cam2",
+      "actor": "Emotions5",
+      "camera": "cam2",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 27,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/pleasant_surprise/cam3",
+      "actor": "Emotions5",
+      "camera": "cam3",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 27,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/pleasant_surprise/cam4",
+      "actor": "Emotions5",
+      "camera": "cam4",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 27,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/pleasant_surprise/cam5",
+      "actor": "Emotions5",
+      "camera": "cam5",
+      "source_expression": "pleasant_surprise",
+      "class": "pleasant_surprise",
+      "frame_count": 27,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/sad/cam1",
+      "actor": "Emotions5",
+      "camera": "cam1",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 56,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/sad/cam2",
+      "actor": "Emotions5",
+      "camera": "cam2",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 56,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/sad/cam3",
+      "actor": "Emotions5",
+      "camera": "cam3",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 56,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/sad/cam4",
+      "actor": "Emotions5",
+      "camera": "cam4",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 56,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/sad/cam5",
+      "actor": "Emotions5",
+      "camera": "cam5",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 56,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/thinking_problem/cam1",
+      "actor": "Emotions5",
+      "camera": "cam1",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 56,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/thinking_problem/cam2",
+      "actor": "Emotions5",
+      "camera": "cam2",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 56,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/thinking_problem/cam3",
+      "actor": "Emotions5",
+      "camera": "cam3",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 56,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/thinking_problem/cam4",
+      "actor": "Emotions5",
+      "camera": "cam4",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 56,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions5/thinking_problem/cam5",
+      "actor": "Emotions5",
+      "camera": "cam5",
+      "source_expression": "thinking_problem",
+      "class": "thinking_memory",
+      "frame_count": 56,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 01/agree_considered",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "agree_considered",
+      "class": "agree_continue",
+      "frame_count": 272,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 01/agree_continue",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "agree_continue",
+      "class": "agree_continue",
+      "frame_count": 219,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 01/agree_pure",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "agree_pure",
+      "class": "agree_continue",
+      "frame_count": 98,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 01/agree_reluctant",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "agree_reluctant",
+      "class": "agree_continue",
+      "frame_count": 370,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 02/aha-light_bulb_moment",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "aha-light_bulb_moment",
+      "class": null,
+      "frame_count": 152,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 02/annoyed_bothered",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "annoyed_bothered",
+      "class": null,
+      "frame_count": 152,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 02/annoyed_rolling-eyes",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "annoyed_rolling-eyes",
+      "class": null,
+      "frame_count": 159,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 02/arrogant",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "arrogant",
+      "class": null,
+      "frame_count": 224,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 03/bored",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "bored",
+      "class": null,
+      "frame_count": 262,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 03/compassion",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "compassion",
+      "class": null,
+      "frame_count": 148,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 03/confused",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "confused",
+      "class": "confusion",
+      "frame_count": 245,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 03/contempt",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "contempt",
+      "class": null,
+      "frame_count": 219,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 04/I_did_not_hear",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "I_did_not_hear",
+      "class": null,
+      "frame_count": 170,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 04/I_dont_care",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "I_dont_care",
+      "class": null,
+      "frame_count": 145,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 04/I_dont_know",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "I_dont_know",
+      "class": "clueless",
+      "frame_count": 154,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 04/I_dont_understand",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "I_dont_understand",
+      "class": "clueless",
+      "frame_count": 222,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 05/disagree_considered",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "disagree_considered",
+      "class": "disagree",
+      "frame_count": 321,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 05/disagree_pure",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "disagree_pure",
+      "class": "disagree",
+      "frame_count": 144,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 05/disagree_reluctant",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "disagree_reluctant",
+      "class": "disagree",
+      "frame_count": 255,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 05/disbelief",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "disbelief",
+      "class": null,
+      "frame_count": 188,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 06/disgust",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "disgust",
+      "class": "disgust",
+      "frame_count": 172,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 06/embarrassment",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "embarrassment",
+      "class": null,
+      "frame_count": 231,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 06/fear_oops",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "fear_oops",
+      "class": null,
+      "frame_count": 165,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 06/fear_terror",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "fear_terror",
+      "class": null,
+      "frame_count": 107,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 07/happy_achievement",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "happy_achievement",
+      "class": "happy",
+      "frame_count": 186,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 07/happy_laughing",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "happy_laughing",
+      "class": "happy",
+      "frame_count": 207,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 07/happy_satiated",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "happy_satiated",
+      "class": "happy",
+      "frame_count": 267,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 07/happy_schadenfreude",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "happy_schadenfreude",
+      "class": "happy",
+      "frame_count": 206,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 08/imagine_negative",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "imagine_negative",
+      "class": null,
+      "frame_count": 361,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 08/imagine_positive",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "imagine_positive",
+      "class": null,
+      "frame_count": 270,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 08/impressed",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "impressed",
+      "class": "pleasant_surprise",
+      "frame_count": 170,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 08/insecurity",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "insecurity",
+      "class": null,
+      "frame_count": 130,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 09/not_convinced",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "not_convinced",
+      "class": null,
+      "frame_count": 163,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 09/pain_felt",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "pain_felt",
+      "class": null,
+      "frame_count": 172,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 09/pain_seen",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "pain_seen",
+      "class": null,
+      "frame_count": 140,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 09/sad",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "sad",
+      "class": "sad",
+      "frame_count": 285,
+      "mapping": "exact",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 10/remember_negative",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "remember_negative",
+      "class": null,
+      "frame_count": 287,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 10/remember_positive",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "remember_positive",
+      "class": null,
+      "frame_count": 166,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 10/thinking_considering",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "thinking_considering",
+      "class": "thinking_memory",
+      "frame_count": 261,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 10/thinking_problem-solving",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "thinking_problem-solving",
+      "class": "thinking_memory",
+      "frame_count": 331,
+      "mapping": "approximate",
+      "reason": null
+    },
+    {
+      "folder": "Emotions6/Subset 11/smiling_encouraging",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "smiling_encouraging",
+      "class": null,
+      "frame_count": 177,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 11/smiling_endearment",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "smiling_endearment",
+      "class": null,
+      "frame_count": 214,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 11/smiling_flirting",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "smiling_flirting",
+      "class": null,
+      "frame_count": 174,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 11/smiling_sad-nostalgia",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "smiling_sad-nostalgia",
+      "class": null,
+      "frame_count": 254,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 12/smiling_triumphant",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "smiling_triumphant",
+      "class": null,
+      "frame_count": 207,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 12/smiling_uncertain",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "smiling_uncertain",
+      "class": null,
+      "frame_count": 218,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 12/smiling_winning",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "smiling_winning",
+      "class": null,
+      "frame_count": 217,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 12/smiling_yeah-right",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "smiling_yeah-right",
+      "class": null,
+      "frame_count": 196,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 13/smiling_sardonic",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "smiling_sardonic",
+      "class": null,
+      "frame_count": 236,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 13/tired",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "tired",
+      "class": null,
+      "frame_count": 268,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    },
+    {
+      "folder": "Emotions6/Subset 13/treudoof_bambi-eyes",
+      "actor": "Emotions6",
+      "camera": "unspecified",
+      "source_expression": "treudoof_bambi-eyes",
+      "class": null,
+      "frame_count": 202,
+      "mapping": "excluded",
+      "reason": "No agreed mapping to the nine output categories"
+    }
+  ],
+  "total_frames": 22109,
+  "small_sequences": 225,
+  "mapped_by_actor": {
+    "Emotions1": 45,
+    "Emotions2": 45,
+    "Emotions3": 45,
+    "Emotions4": 45,
+    "Emotions5": 45,
+    "Emotions6": 19
+  },
+  "mapped_by_class": {
+    "agree_continue": 29,
+    "clueless": 27,
+    "confusion": 26,
+    "disagree": 28,
+    "disgust": 26,
+    "happy": 29,
+    "pleasant_surprise": 26,
+    "sad": 26,
+    "thinking_memory": 27
+  },
+  "notes": [
+    "Approximate aliases are category choices, not proven semantic equivalence.",
+    "Emotions6 is audited separately and excluded from default training/evaluation.",
+    "Camera views of one performance are correlated."
+  ]
+}

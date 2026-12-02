@@ -1,0 +1,196 @@
+{
+  "classes": [
+    "agree_continue",
+    "clueless",
+    "confusion",
+    "disagree",
+    "disgust",
+    "happy",
+    "pleasant_surprise",
+    "sad",
+    "thinking_memory"
+  ],
+  "preprocessing": "fixed_face",
+  "seed": 42,
+  "epochs": 30,
+  "training_actors": [
+    "Emotions1",
+    "Emotions2",
+    "Emotions3",
+    "Emotions4"
+  ],
+  "development_actor": "Emotions5",
+  "train_sequences": 179,
+  "development_sequences": 42,
+  "provenance": "Backbone reused from original checkpoint of unverified provenance. Development results are not an independent test.",
+  "skipped": [
+    {
+      "folder": "Emotions2/agree/cam1",
+      "reason": "No face in starting frame. Face the camera and improve lighting."
+    },
+    {
+      "folder": "Emotions5/clueless/cam1",
+      "reason": "No face in starting frame. Face the camera and improve lighting."
+    },
+    {
+      "folder": "Emotions5/confusion/cam1",
+      "reason": "No face in starting frame. Face the camera and improve lighting."
+    },
+    {
+      "folder": "Emotions5/disagree/cam1",
+      "reason": "No face in starting frame. Face the camera and improve lighting."
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.2789857983589172,
+      "development_accuracy": 0.1428571492433548
+    },
+    {
+      "epoch": 2,
+      "loss": 2.0414638022581735,
+      "development_accuracy": 0.2142857164144516
+    },
+    {
+      "epoch": 3,
+      "loss": 1.8474322458108265,
+      "development_accuracy": 0.1428571492433548
+    },
+    {
+      "epoch": 4,
+      "loss": 1.652225027481715,
+      "development_accuracy": 0.2142857164144516
+    },
+    {
+      "epoch": 5,
+      "loss": 1.458284576733907,
+      "development_accuracy": 0.2142857164144516
+    },
+    {
+      "epoch": 6,
+      "loss": 1.2311185548702877,
+      "development_accuracy": 0.1666666716337204
+    },
+    {
+      "epoch": 7,
+      "loss": 1.0404680718978245,
+      "development_accuracy": 0.190476194024086
+    },
+    {
+      "epoch": 8,
+      "loss": 0.9516397515932719,
+      "development_accuracy": 0.2142857164144516
+    },
+    {
+      "epoch": 9,
+      "loss": 0.7441039284070333,
+      "development_accuracy": 0.2380952388048172
+    },
+    {
+      "epoch": 10,
+      "loss": 0.622665618856748,
+      "development_accuracy": 0.1666666716337204
+    },
+    {
+      "epoch": 11,
+      "loss": 0.4740511626005173,
+      "development_accuracy": 0.2380952388048172
+    },
+    {
+      "epoch": 12,
+      "loss": 0.38541559129953384,
+      "development_accuracy": 0.190476194024086
+    },
+    {
+      "epoch": 13,
+      "loss": 0.270847858240207,
+      "development_accuracy": 0.1666666716337204
+    },
+    {
+      "epoch": 14,
+      "loss": 0.19452915589014688,
+      "development_accuracy": 0.190476194024086
+    },
+    {
+      "epoch": 15,
+      "loss": 0.147524269297719,
+      "development_accuracy": 0.2142857164144516
+    },
+    {
+      "epoch": 16,
+      "loss": 0.11707127218445142,
+      "development_accuracy": 0.1428571492433548
+    },
+    {
+      "epoch": 17,
+      "loss": 0.08700230624526739,
+      "development_accuracy": 0.1666666716337204
+    },
+    {
+      "epoch": 18,
+      "loss": 0.06807586488624413,
+      "development_accuracy": 0.2142857164144516
+    },
+    {
+      "epoch": 19,
+      "loss": 0.06172607777019342,
+      "development_accuracy": 0.1666666716337204
+    },
+    {
+      "epoch": 20,
+      "loss": 0.04963439175238212,
+      "development_accuracy": 0.190476194024086
+    },
+    {
+      "epoch": 21,
+      "loss": 0.040697723627090454,
+      "development_accuracy": 0.1428571492433548
+    },
+    {
+      "epoch": 22,
+      "loss": 0.03538184131806096,
+      "development_accuracy": 0.2142857164144516
+    },
+    {
+      "epoch": 23,
+      "loss": 0.031667407446851335,
+      "development_accuracy": 0.1666666716337204
+    },
+    {
+      "epoch": 24,
+      "loss": 0.028966111907114584,
+      "development_accuracy": 0.1666666716337204
+    },
+    {
+      "epoch": 25,
+      "loss": 0.023742027735958498,
+      "development_accuracy": 0.1666666716337204
+    },
+    {
+      "epoch": 26,
+      "loss": 0.021155550455053646,
+      "development_accuracy": 0.2142857164144516
+    },
+    {
+      "epoch": 27,
+      "loss": 0.01946845914547642,
+      "development_accuracy": 0.190476194024086
+    },
+    {
+      "epoch": 28,
+      "loss": 0.01789525857505699,
+      "development_accuracy": 0.190476194024086
+    },
+    {
+      "epoch": 29,
+      "loss": 0.0159337823279202,
+      "development_accuracy": 0.1666666716337204
+    },
+    {
+      "epoch": 30,
+      "loss": 0.014124603243544698,
+      "development_accuracy": 0.1666666716337204
+    }
+  ]
+}

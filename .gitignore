@@ -1,0 +1,12 @@
+venv/
+Emotions*/
+*.pt
+.DS_Store
+__pycache__/
+.cache/
+dist/
+.agents/
+.claude/
+reports/streamlit.log
+DEMO_BACKUP.html
+MEETING_GUIDE.md
